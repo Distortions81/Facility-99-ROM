@@ -7,7 +7,7 @@ Explore a reactor hall and its connecting corridors in a first-person raycasting
 <p align="center">
   <img src="docs/facility-99.gif" width="768" alt="Walking through the reactor hall and turning past brightly patterned walls in Facility 99">
   <br>
-  <em>Fast-color replay in the 3 MHz development emulator · 12.46 FPS averaged over this route</em>
+  <em>Fast-color replay in the 3 MHz development emulator · 12.38 FPS averaged over this route</em>
 </p>
 
 ## Play in MAME
@@ -44,8 +44,8 @@ The renderer casts 32 rays and samples four texture positions per ray to produce
 ## SHA-256 checksums
 
 ```text
-cc417a3c12417eca6d8b121eddabff30f3a6bfd638549c03ef0931dfb8b72123  Facility-99-Fast-Color.rpk
-38d60fc3edfa256e5a3d94e1a1ac3fa63c9d08b64cf8d5b0cbf22b623fdb0088  Facility-99-Fast-Color.bin
+577a16658a8f90ac63d6899d843242d6a76e52397e2186b3df6fadf64581bade  Facility-99-Fast-Color.rpk
+a83fd88f0480a3f49a7b06d8aeae5554aac4f5017fac0d4b0f9a570f83ffbd80  Facility-99-Fast-Color.bin
 ```
 
 [MIT License](LICENSE) · Copyright © 2026 Distortions81
